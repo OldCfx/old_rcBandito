@@ -19,6 +19,5 @@ server_scripts {
 }
 
 dependencies {
-	'es_extended',
-	'ox_inventory'
+	'es_extended'
 }
